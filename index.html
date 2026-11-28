@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b16">
+  <meta name="description" content="OASIS is an IoT and AI-powered smart village platform. Seven connected systems for smarter living and a sustainable future.">
+  <title>OASIS — Smarter Living, Sustainable Future</title>
+
+  <link rel="icon" type="image/png" href="assets/logo-no-bg.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="misc.skip">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="#home">
+        <img class="brand-logo" src="assets/logo-no-bg.png" alt="OASIS CleanTech logo">
+        <span class="brand-text"><strong>OASIS</strong><span>CleanTech</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
+        <a href="#technology" data-i18n="nav.technology">Technology</a>
+        <a href="#sustainability" data-i18n="nav.sustainability">Sustainability</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="AR — Switch to Arabic" title="العربية">AR</button>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact" data-i18n="nav.cta">Partner with us</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+        <svg class="hero-circuit" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <path d="M0 150h180l60 60v140l90 90h220"/>
+            <path d="M1440 210h-240l-70 70v190l-80 80H820"/>
+            <path d="M0 720h200l70-70v-120l80-80h180"/>
+            <path d="M1440 790h-300l-60-60V530l-90-90h-160"/>
+            <path d="M430 0v120l60 60h180l60 60"/>
+          </g>
+          <g fill="currentColor">
+            <circle cx="550" cy="440" r="4"/><circle cx="1050" cy="550" r="4"/>
+            <circle cx="350" cy="450" r="4"/><circle cx="990" cy="440" r="4"/>
+            <circle cx="670" cy="240" r="4"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero.eyebrow">IoT-based Smart Village Platform</span></p>
+          <h1 data-i18n-html="hero.title">Smarter Living,<br><span class="text-gradient">Sustainable Future.</span></h1>
+          <p class="hero-lede" data-i18n="hero.lede">
+            One connected platform that brings home, water, mobility, waste, lighting, security and traffic together — to make communities more efficient, safer and greener.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#solutions" data-i18n="hero.primary">Explore our solutions</a>
+            <a class="btn btn-outline" href="#contact" data-i18n="hero.secondary">Talk to our team</a>
+          </div>
+          <div class="hero-trust">
+            <span class="trust-mark" aria-hidden="true">✦</span>
+            <span data-i18n="hero.trust">Built around real sensors, real data and real community needs.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card">
+            <div class="visual-topbar">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="visual-title" data-i18n="hero.visualTitle">oasis / village-os</span>
+              <span class="live-dot"></span>
+            </div>
+
+            <div class="village-scene">
+              <svg viewBox="0 0 460 320" role="img">
+                <defs>
+                  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#0d3a30"/><stop offset="100%" stop-color="#0a251f"/>
+                  </linearGradient>
+                  <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2f9c6b"/><stop offset="100%" stop-color="#11513b"/>
+                  </linearGradient>
+                </defs>
+                <rect width="460" height="320" rx="16" fill="url(#sky)"/>
+                <circle cx="375" cy="58" r="26" fill="#4ade80" opacity=".18"/>
+                <circle cx="375" cy="58" r="13" fill="#86efac" opacity=".75"/>
+
+                <!-- network lines -->
+                <g stroke="#5eead4" stroke-width="1.2" opacity=".45" stroke-dasharray="4 5" fill="none">
+                  <path d="M72 118h64v54h58"/><path d="M260 172h48V92h58"/>
+                  <path d="M138 172v70h96"/><path d="M308 172v70h42"/>
+                </g>
+                <g fill="#5eead4">
+                  <circle cx="72" cy="118" r="4"/><circle cx="260" cy="172" r="4"/>
+                  <circle cx="366" cy="92" r="4"/><circle cx="234" cy="242" r="4"/>
+                </g>
+
+                <!-- houses -->
+                <path d="M60 236v-52l44-36 44 36v52Z" fill="#d8f3e4" opacity=".92"/>
+                <path d="M56 186l48-38 48 38" fill="none" stroke="#7dd3a8" stroke-width="5" stroke-linejoin="round"/>
+                <rect x="86" y="204" width="16" height="16" rx="2" fill="#0f513a"/>
+                <rect x="118" y="204" width="16" height="16" rx="2" fill="#0f513a"/>
+                <path d="M180 236v-42l38-30 38 30v42Z" fill="#bde9d3"/>
+                <path d="M177 196l41-32 41 32" fill="none" stroke="#4ade80" stroke-width="5" stroke-linejoin="round"/>
+                <rect x="204" y="210" width="14" height="14" rx="2" fill="#0f513a"/>
+                <path d="M290 236v-36l34-26 34 26v36Z" fill="#d8f3e4" opacity=".85"/>
+                <path d="M287 202l37-28 37 28" fill="none" stroke="#7dd3a8" stroke-width="4" stroke-linejoin="round"/>
+                <rect x="312" y="214" width="12" height="12" rx="2" fill="#0f513a"/>
+
+                <!-- tree + streetlight + water + car -->
+                <path d="M148 236v-30" stroke="#86efac" stroke-width="4"/>
+                <circle cx="148" cy="198" r="15" fill="#22c55e" opacity=".85"/>
+                <path d="M400 236v-64" stroke="#94a3b8" stroke-width="3"/>
+                <circle cx="400" cy="166" r="8" fill="#fde68a"/>
+                <circle cx="400" cy="166" r="16" fill="#fde68a" opacity=".16"/>
+                <path d="M32 254c8-10 16-18 16-18s8 8 16 18a16 16 0 0 1-32 0Z" fill="#38bdf8" opacity=".85"/>
+                <g transform="translate(340 246)">
+                  <rect x="0" y="8" width="36" height="12" rx="4" fill="#5eead4"/>
+                  <circle cx="9" cy="21" r="4" fill="#0b2a21"/><circle cx="27" cy="21" r="4" fill="#0b2a21"/>
+                </g>
+
+                <!-- fields -->
+                <path d="M0 252c70-16 140 14 210 0s160 16 250 0v68H0Z" fill="url(#field)"/>
+                <path d="M0 272c80 18 150-14 230 0s150-12 230 0" fill="none" stroke="#7dd3a8" stroke-width="2" opacity=".5"/>
+                <path d="M0 292c90-16 160 14 250 0s130 12 210 0" fill="none" stroke="#7dd3a8" stroke-width="2" opacity=".32"/>
+              </svg>
+
+              <div class="float-chip chip-a"><span class="chip-icon">◉</span><span data-i18n="hero.chip1">Sensors live</span></div>
+              <div class="float-chip chip-b"><span class="chip-icon">✦</span><span data-i18n="hero.chip2">AI insights</span></div>
+              <div class="float-chip chip-c"><span class="chip-icon">↗</span><span data-i18n="hero.chip3">7 systems</span></div>
+            </div>
+
+            <div class="visual-stats">
+              <div><strong data-count="7">0</strong><span data-i18n="hero.stat1">connected systems</span></div>
+              <div><strong data-count="40" data-suffix="%">0%</strong><span data-i18n="hero.stat2">lighting energy saved</span></div>
+              <div><strong data-count="85" data-suffix="%">0%</strong><span data-i18n="hero.stat3">sensor accuracy</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container marquee-wrap reveal">
+        <div class="marquee" aria-label="OASIS highlights">
+          <span>ESP32 &amp; IoT</span><i></i><span>AI analytics</span><i></i><span>Water intelligence</span><i></i>
+          <span>Smart mobility</span><i></i><span>Circular waste</span><i></i><span>Green energy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="about.kicker">About OASIS</p>
+          <h2 data-i18n="about.title">A village that thinks as one system.</h2>
+          <p class="section-lede" data-i18n="about.lead">
+            OASIS is a smart-village model powered by IoT and AI. We connect the services people use every day so resources are used wisely and community management becomes simpler.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p data-i18n="about.p1">Most "smart" solutions work in isolation: a smart meter here, a camera there, a separate app for each. OASIS brings them onto one platform, where sensors, controllers and data work together instead of competing.</p>
+            <p data-i18n="about.p2">The result is a better quality of life, less waste of energy and water, and clearer information for the people who run the community.</p>
+            <div class="about-goal">
+              <span class="goal-icon" aria-hidden="true">◎</span>
+              <p data-i18n="about.goal">Our goal: make sustainable living practical, measurable and affordable for real communities.</p>
+            </div>
+          </div>
+
+          <div class="challenge-card reveal">
+            <h3 data-i18n="about.challengeTitle">The challenges we address</h3>
+            <ul class="challenge-list">
+              <li><span>01</span><span data-i18n="about.c1">Inefficient energy consumption</span></li>
+              <li><span>02</span><span data-i18n="about.c2">Water used without real data</span></li>
+              <li><span>03</span><span data-i18n="about.c3">Hard-to-manage waste collection</span></li>
+              <li><span>04</span><span data-i18n="about.c4">Gaps in security and facility monitoring</span></li>
+              <li><span>05</span><span data-i18n="about.c5">Services that do not talk to each other</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="approach-grid">
+          <article class="approach-card reveal">
+            <span class="approach-num">01</span>
+            <h3 data-i18n="about.a1t">Sense</h3>
+            <p data-i18n="about.a1d">Sensors measure soil moisture, light, movement, fill levels and more, in real time.</p>
+          </article>
+          <article class="approach-card reveal">
+            <span class="approach-num">02</span>
+            <h3 data-i18n="about.a2t">Connect</h3>
+            <p data-i18n="about.a2d">IoT controllers send every reading to one shared backend and one mobile app.</p>
+          </article>
+          <article class="approach-card reveal">
+            <span class="approach-num">03</span>
+            <h3 data-i18n="about.a3t">Act</h3>
+            <p data-i18n="about.a3d">Automation and AI turn data into decisions: water only when needed, light only when useful.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOLUTIONS ============ -->
+    <section class="section section-dark" id="solutions">
+      <div class="container">
+        <div class="section-head section-head-light reveal">
+          <p class="kicker" data-i18n="solutions.kicker">Our solutions</p>
+          <h2 data-i18n="solutions.title">Seven systems. One connected village.</h2>
+          <p class="section-lede" data-i18n="solutions.lede">Each system works on its own — and becomes more powerful when connected to the rest.</p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M9.5 20v-6h5v6"/></svg></div>
+            <h3 data-i18n="solutions.s1n">Smart Home</h3>
+            <p data-i18n="solutions.s1d">Comfort and safety, automated and controlled from one app.</p>
+            <span class="solution-tags" data-i18n="solutions.s1t">Lighting · Fans · Gas detection · Door control</span>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><path d="M12 3c3.2 4 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.8-7 6-11Z"/></svg></div>
+            <h3 data-i18n="solutions.s2n">Smart Irrigation</h3>
+            <p data-i18n="solutions.s2d">Water goes where the soil actually needs it.</p>
+            <span class="solution-tags" data-i18n="solutions.s2t">Soil moisture · Weather sensing · Auto irrigation</span>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><path d="M4 16v-5l2-5h12l2 5v5"/><path d="M4 16h16"/><circle cx="7.5" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></svg></div>
+            <h3 data-i18n="solutions.s3n">Smart Parking</h3>
+            <p data-i18n="solutions.s3d">Know which spaces are free before you arrive.</p>
+            <span class="solution-tags" data-i18n="solutions.s3t">Vehicle detection · Space monitoring · App view</span>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><path d="M4 15.5h4l-2 3.5"/><path d="M9.5 4.5 7 8.5h4.2"/><path d="M17.5 8.5h-4l2-3.5"/><path d="M14.5 19.5 17 15.5h-4.2"/><path d="M6.5 8.5 4 12.5"/><path d="M17.5 15.5 20 11.5"/></svg></div>
+            <h3 data-i18n="solutions.s4n">Smart Waste Management</h3>
+            <p data-i18n="solutions.s4d">Bins report their own fill level — no guesswork, no missed collections.</p>
+            <span class="solution-tags" data-i18n="solutions.s4t">Fill-level sensors · Status tracking · Route planning</span>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="11" rx="2"/><circle cx="10" cy="12.5" r="3"/><path d="M17 10.5 21 8v9l-4-2.5"/></svg></div>
+            <h3 data-i18n="solutions.s5n">Smart Lighting</h3>
+            <p data-i18n="solutions.s5d">Light responds to daylight and movement, cutting energy use.</p>
+            <span class="solution-tags" data-i18n="solutions.s5t">Ambient sensor · Motion sensor · ~40% savings</span>
+          </article>
+
+          <article class="solution-card reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="14" rx="3"/><circle cx="12" cy="6.5" r="1.1"/><circle cx="12" cy="10" r="1.1"/><circle cx="12" cy="13.5" r="1.1"/><path d="M12 17v4"/></svg></div>
+            <h3 data-i18n="solutions.s6n">Smart Surveillance</h3>
+            <p data-i18n="solutions.s6d">Cameras, motion detection and access control for safer facilities.</p>
+            <span class="solution-tags" data-i18n="solutions.s6t">IP cameras · Motion &amp; sound · RFID access</span>
+          </article>
+
+          <article class="solution-card solution-card-wide reveal">
+            <div class="solution-icon"><svg viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M5 17V9l7-4 7 4v8"/><path d="M9 17v-4h6v4"/><circle cx="12" cy="4" r="1.6"/></svg></div>
+            <h3 data-i18n="solutions.s7n">Smart Traffic</h3>
+            <p data-i18n="solutions.s7d">Controlled intersections and better visibility of village traffic.</p>
+            <span class="solution-tags" data-i18n="solutions.s7t">Traffic lights · Controlled junctions · Village-wide view</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AI & IoT ============ -->
+    <section class="section section-light" id="technology">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker" data-i18n="tech.kicker">AI &amp; IoT integration</p>
+          <h2 data-i18n="tech.title">The technology behind the calm.</h2>
+          <p class="section-lede" data-i18n="tech.lede">A simple four-step loop turns physical signals into better decisions — automatically.</p>
+        </div>
+
+        <div class="flow" aria-label="Data flow">
+          <div class="flow-step reveal"><span class="flow-num">01</span><h3 data-i18n="tech.f1t">Sense</h3><p data-i18n="tech.f1d">Sensors collect light, moisture, motion, fill level and safety signals.</p></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step reveal"><span class="flow-num">02</span><h3 data-i18n="tech.f2t">Connect</h3><p data-i18n="tech.f2d">ESP32 controllers publish data through lightweight device messaging.</p></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step reveal"><span class="flow-num">03</span><h3 data-i18n="tech.f3t">Analyse</h3><p data-i18n="tech.f3d">AI and rules find patterns, predict needs and flag anomalies.</p></div>
+          <span class="flow-arrow" aria-hidden="true">→</span>
+          <div class="flow-step reveal"><span class="flow-num">04</span><h3 data-i18n="tech.f4t">Act</h3><p data-i18n="tech.f4d">The app and automation layer respond in seconds — or notify an operator.</p></div>
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-card reveal">
+            <span class="tech-icon">⌁</span>
+            <h3 data-i18n="tech.p1t">IoT, not gadgets</h3>
+            <p data-i18n="tech.p1d">One controller network, one data model and one app — so a sensor in the field means something to the lighting system too.</p>
+          </article>
+          <article class="tech-card reveal">
+            <span class="tech-icon">✦</span>
+            <h3 data-i18n="tech.p2t">AI with a purpose</h3>
+            <p data-i18n="tech.p2d">Used where it helps: spotting usage patterns, optimising irrigation schedules and detecting unusual activity.</p>
+          </article>
+          <article class="tech-card reveal">
+            <span class="tech-icon">▦</span>
+            <h3 data-i18n="tech.p3t">Built to scale</h3>
+            <p data-i18n="tech.p3d">Each subsystem can be deployed on its own, then added to the village platform as the community grows.</p>
+          </article>
+        </div>
+
+        <p class="tech-note reveal" data-i18n="tech.note">Prototype stack: ESP32 controllers, sensors and actuators, a mobile app, a .NET backend and MQTT device communication.</p>
+      </div>
+    </section>
+
+    <!-- ============ SUSTAINABILITY ============ -->
+    <section class="section section-sustain" id="sustainability">
+      <div class="container">
+        <div class="section-head section-head-light reveal">
+          <p class="kicker" data-i18n="sust.kicker">Sustainability</p>
+          <h2 data-i18n="sust.title">Less waste. More life.</h2>
+          <p class="section-lede" data-i18n="sust.lede">Every system is designed to use fewer resources and make the savings visible.</p>
+        </div>
+
+        <div class="sustain-grid">
+          <div class="sustain-main reveal">
+            <div class="sustain-stat"><strong><span data-count="40" data-suffix="%">0%</span></strong><span data-i18n="sust.m1">less energy for street lighting in testing</span></div>
+            <div class="sustain-stat"><strong><span data-count="85" data-suffix="%">0%</span></strong><span data-i18n="sust.m2">sensor accuracy reported in prototype testing</span></div>
+            <div class="sustain-stat"><strong><span data-count="7">0</span></strong><span data-i18n="sust.m3">systems sharing one platform</span></div>
+            <p class="sustain-fineprint" data-i18n="sust.fine">Figures come from prototype testing; solar power is a planned next-phase addition.</p>
+          </div>
+
+          <div class="sustain-cards">
+            <article class="sustain-card reveal"><span>↘</span><div><h3 data-i18n="sust.i1t">Energy</h3><p data-i18n="sust.i1d">Lights and devices run only when they are actually needed.</p></div></article>
+            <article class="sustain-card reveal"><span>◉</span><div><h3 data-i18n="sust.i2t">Water</h3><p data-i18n="sust.i2d">Irrigation follows soil data instead of a fixed schedule.</p></div></article>
+            <article class="sustain-card reveal"><span>♻</span><div><h3 data-i18n="sust.i3t">Waste</h3><p data-i18n="sust.i3d">Full bins are spotted early, so collection routes make fewer trips.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="kicker" data-i18n="contact.kicker">Contact us</p>
+          <h2 data-i18n="contact.title">Let's build the next smart community together.</h2>
+          <p class="section-lede" data-i18n="contact.lede">Looking for pilot villages, technical partners and collaborators who want to make connected living real.</p>
+
+          <div class="contact-methods">
+            <a class="contact-method" href="mailto:info@oasiscleantech.com">
+              <span class="method-icon">✉</span>
+              <span><small data-i18n="contact.emailLabel">Email</small><strong>info@oasiscleantech.com</strong></span>
+              <span class="method-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-method" href="https://wa.me/201091500201" target="_blank" rel="noopener noreferrer">
+              <span class="method-icon">◈</span>
+              <span><small data-i18n="contact.whatsappLabel">WhatsApp</small><strong>+201091500201</strong></span>
+              <span class="method-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="contact-note" data-i18n="contact.note">More official platform links can be added here as they become available.</p>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <label for="cf-name" data-i18n="contact.name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required placeholder="Ahmed Hassan" data-i18n-ph="contact.phName">
+          </div>
+          <div class="form-row">
+            <label for="cf-email" data-i18n="contact.email">Email address</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" data-i18n-ph="contact.phEmail">
+          </div>
+          <div class="form-row">
+            <label for="cf-interest" data-i18n="contact.interest">I'm interested as a…</label>
+            <select id="cf-interest" name="interest">
+              <option value="pilot" data-i18n="contact.opt1">Pilot village / municipality</option>
+              <option value="partner" data-i18n="contact.opt2">Technical partner</option>
+              <option value="investor" data-i18n="contact.opt3">Investor</option>
+              <option value="other" data-i18n="contact.opt4">Other / just curious</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cf-message" data-i18n="contact.message">Message</label>
+            <textarea id="cf-message" name="message" rows="4" required placeholder="Tell us a little about your community or idea..." data-i18n-ph="contact.phMessage"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" data-i18n="contact.submit">Send message</button>
+          <p class="form-note" id="formNote" data-i18n="contact.formNote">Opens your email app with the message ready to send. No data is stored here.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/logo-no-bg.png" alt="OASIS CleanTech logo">
+        <p data-i18n="footer.tagline">Smarter Living, Sustainable Future.</p>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.explore">Explore</h3>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
+        <a href="#technology" data-i18n="nav.technology">Technology</a>
+        <a href="#sustainability" data-i18n="nav.sustainability">Sustainability</a>
+      </div>
+      <div class="footer-col">
+        <h3 data-i18n="footer.connect">Connect</h3>
+        <a href="mailto:info@oasiscleantech.com">info@oasiscleantech.com</a>
+        <a href="https://wa.me/201091500201" target="_blank" rel="noopener noreferrer">+201091500201</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footer.rights">© 2026 OASIS-CleanTech. All rights reserved.</span>
+      <span data-i18n="footer.made">Designed for communities, built on connected intelligence.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
