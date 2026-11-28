@@ -4,7 +4,7 @@ const I18N = {
     'misc.skip': 'Skip to content',
     'misc.switchAr': 'AR — Switch to Arabic',
     'misc.switchEn': 'EN — Switch to English',
-    'nav.home': 'Home', 'nav.about': 'About', 'nav.solutions': 'Solutions', 'nav.technology': 'Technology', 'nav.sustainability': 'Sustainability', 'nav.contact': 'Contact', 'nav.cta': 'Partner with us',
+    'nav.home': 'Home', 'nav.about': 'About', 'nav.how': 'How It Works', 'nav.solutions': 'Solutions', 'nav.technology': 'Technology', 'nav.sustainability': 'Sustainability', 'nav.contact': 'Contact', 'nav.cta': 'Partner with us',
     'hero.eyebrow': 'IoT & AI Smart Village Platform',
     'hero.t1': 'Smarter Living,', 'hero.t2': 'Sustainable Future.',
     'hero.lede': 'OASIS connects seven intelligent systems into one living platform — turning villages into efficient, safe, and sustainable communities through IoT and AI.',
@@ -29,6 +29,26 @@ const I18N = {
     'about.c4': 'Gaps in security and facility monitoring',
     'about.c5': 'Services that do not talk to each other',
 
+
+    'how.kicker': 'How OASIS Works',
+    'how.title': 'From sensors to <span class="text-accent">smart decisions.</span>',
+    'how.lede': 'One connected flow turns real-world signals into insights, actions, and better community management.',
+    'how.s1t': 'Data Collection', 'how.s1s': 'Sensors capture real-time signals',
+    'how.s1d': 'Every system uses sensors suited to its role, collecting real-time data from the environment: temperature and humidity in homes, soil moisture for irrigation, light and motion, parking and waste fill levels, and surveillance and traffic data.',
+    'how.s1tags': ['Temperature & humidity', 'Soil moisture', 'Light & motion', 'Parking & waste levels', 'Surveillance & traffic'],
+    'how.s2t': 'Processing', 'how.s2s': 'ESP32-S3 handles and routes data',
+    'how.s2d': 'The ESP32-S3 acts as a microcontroller that receives sensor readings, processes them, controls connected components, and sends the data to the central system.',
+    'how.s2tags': ['ESP32-S3 microcontroller', 'Local processing', 'Device control', 'Data transmission'],
+    'how.s3t': 'Connectivity', 'how.s3s': 'IoT platform unifies every system',
+    'how.s3d': 'Systems communicate through an IoT architecture, where data is aggregated and made available for monitoring and control through the OASIS platform and application.',
+    'how.s3tags': ['IoT architecture', 'Unified data flow', 'Platform integration', 'Real-time availability'],
+    'how.s4t': 'AI Integration', 'how.s4s': 'Analysis supports smarter decisions',
+    'how.s4d': 'AI analyzes data to support decision-making and improve system efficiency — for example, helping determine irrigation needs and identifying resource consumption patterns.',
+    'how.s4tags': ['Data analysis', 'Decision support', 'Irrigation insights', 'Resource patterns'],
+    'how.s4note': 'Some AI functions focus on analysis and decision support, not necessarily fully autonomous control in every system.',
+    'how.s5t': 'Monitoring & Control', 'how.s5s': 'The Flutter app puts you in control',
+    'how.s5d': 'Through the OASIS Flutter app, users can monitor system status, view data and alerts, and control the available functions for each system from one place.',
+    'how.s5tags': ['Flutter app', 'Live monitoring', 'Alerts & insights', 'System control'],
     'sol.kicker': 'Our Solutions',
     'sol.title': 'Seven systems. <span class="text-accent">One intelligent village.</span>',
     'sol.lede': 'Explore the connected systems that make OASIS work. Select a system to see how it contributes to the village.',
@@ -84,7 +104,7 @@ const I18N = {
     'misc.skip': 'تخطَّ إلى المحتوى',
     'misc.switchAr': 'AR — Switch to Arabic',
     'misc.switchEn': 'EN — التبديل إلى الإنجليزية',
-    'nav.home': 'الرئيسية', 'nav.about': 'عن أوسيس', 'nav.solutions': 'الحلول', 'nav.technology': 'التقنية', 'nav.sustainability': 'الاستدامة', 'nav.contact': 'تواصل معنا', 'nav.cta': 'كن شريكنا',
+    'nav.home': 'الرئيسية', 'nav.about': 'عن أوسيس', 'nav.how': 'آلية العمل', 'nav.solutions': 'الحلول', 'nav.technology': 'التقنية', 'nav.sustainability': 'الاستدامة', 'nav.contact': 'تواصل معنا', 'nav.cta': 'كن شريكنا',
     'hero.eyebrow': 'منصة قرية ذكية مدعومة بإنترنت الأشياء والذكاء الاصطناعي',
     'hero.t1': 'حياة أذكى،', 'hero.t2': 'مستقبل مستدام.',
     'hero.lede': 'أوسيس تربط سبعة أنظمة ذكية في منصة حيّة واحدة — لتحويل القرى إلى مجتمعات أكثر كفاءة وأمانًا واستدامة عبر إنترنت الأشياء والذكاء الاصطناعي.',
@@ -109,6 +129,26 @@ const I18N = {
     'about.c4': 'فجوات في الأمان ومراقبة المرافق',
     'about.c5': 'خدمات لا تتواصل فيما بينها',
 
+
+    'how.kicker': 'آلية عمل أوسيس',
+    'how.title': 'من الحساسات إلى <span class="text-accent">قرارات ذكية.</span>',
+    'how.lede': 'تدفق واحد متصل يحوّل الإشارات الواقعية إلى رؤى وإجراءات وإدارة أفضل للمجتمع.',
+    'how.s1t': 'جمع البيانات', 'how.s1s': 'الحساسات تلتقط الإشارات لحظيًا',
+    'how.s1d': 'كل نظام يحتوي على حساسات مناسبة لوظيفته تجمع البيانات من البيئة المحيطة: درجة الحرارة والرطوبة داخل المنازل، رطوبة التربة لاحتياجات الري، بيانات الإضاءة والحركة، بيانات المواقف ومستوى امتلاء المخلفات، وبيانات المراقبة والمرور.',
+    'how.s1tags': ['الحرارة والرطوبة', 'رطوبة التربة', 'الإضاءة والحركة', 'المواقف والمخلفات', 'المراقبة والمرور'],
+    'how.s2t': 'معالجة البيانات', 'how.s2s': 'ESP32-S3 يستقبل ويعالج ويوجّه',
+    'how.s2d': 'يعمل ESP32-S3 كمتحكم دقيق مسؤول عن استقبال قراءات الحساسات ومعالجتها والتحكم في المكونات المتصلة به، ثم إرسال البيانات إلى النظام المركزي.',
+    'how.s2tags': ['متحكم ESP32-S3', 'معالجة محلية', 'التحكم بالمكونات', 'إرسال البيانات'],
+    'how.s3t': 'الاتصال والتكامل', 'how.s3s': 'منصة IoT توحّد كل الأنظمة',
+    'how.s3d': 'تتواصل الأنظمة عبر بنية إنترنت الأشياء، حيث يتم تجميع البيانات وإتاحتها للمتابعة والتحكم من خلال منصة وتطبيق أوسيس.',
+    'how.s3tags': ['بنية IoT', 'تدفق بيانات موحّد', 'تكامل المنصة', 'إتاحة لحظية'],
+    'how.s4t': 'تكامل الذكاء الاصطناعي', 'how.s4s': 'التحليل يدعم قرارات أذكى',
+    'how.s4d': 'يحلل الذكاء الاصطناعي البيانات لدعم اتخاذ القرار وتحسين كفاءة الأنظمة — مثل المساعدة في تحديد احتياجات الري وتحليل أنماط استهلاك الموارد.',
+    'how.s4tags': ['تحليل البيانات', 'دعم القرار', 'رؤى الري', 'أنماط الاستهلاك'],
+    'how.s4note': 'بعض وظائف الذكاء الاصطناعي تركز على تحليل البيانات ودعم القرار، وليس بالضرورة تحكمًا ذاتيًا كاملًا في كل الأنظمة.',
+    'how.s5t': 'المتابعة والتحكم', 'how.s5s': 'تطبيق Flutter يضعك في موقع التحكم',
+    'how.s5d': 'من خلال تطبيق أوسيس المبني بـ Flutter، يمكن للمستخدم متابعة حالة الأنظمة، والاطلاع على البيانات والتنبيهات، والتحكم في الوظائف المتاحة لكل نظام من مكان واحد.',
+    'how.s5tags': ['تطبيق Flutter', 'متابعة مباشرة', 'تنبيهات ورؤى', 'التحكم بالأنظمة'],
     'sol.kicker': 'حلولنا',
     'sol.title': 'سبعة أنظمة. <span class="text-accent">قرية ذكية واحدة.</span>',
     'sol.lede': 'استكشف الأنظمة المتصلة التي تجعل أوسيس تعمل. اختر نظامًا لمعرفة كيف يخدم القرية.',
@@ -202,6 +242,7 @@ function applyLang() {
   $('#hubPrev').setAttribute('aria-label', lang === 'ar' ? 'النظام السابق' : 'Previous system');
   $('#hubNext').setAttribute('aria-label', lang === 'ar' ? 'النظام التالي' : 'Next system');
   updateHub(currentSystem, false);
+  updateHowStep(howStep, false);
   updateNavIndicator();
 }
 
@@ -485,9 +526,77 @@ function initForm() {
   });
 }
 
+/* How It Works */
+let howStep = 0;
+let howTimer = null;
+function updateHowStep(idx, manual = false) {
+  howStep = idx;
+  const steps = $$('.how-step');
+  steps.forEach((btn, i) => {
+    const active = i === idx;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-selected', active ? 'true' : 'false');
+  });
+  const panel = $('#howPanel');
+  if (panel) panel.setAttribute('aria-labelledby', `howTab${idx}`);
+  const n = idx + 1;
+  $('#howDetailTitle').textContent = t(`how.s${n}t`);
+  $('#howDetailDesc').textContent = t(`how.s${n}d`);
+  const tags = t(`how.s${n}tags`);
+  const tagsWrap = $('#howDetailTags');
+  tagsWrap.innerHTML = '';
+  (Array.isArray(tags) ? tags : []).forEach(tag => {
+    const sEl = document.createElement('span');
+    sEl.className = 'feature-tag';
+    sEl.textContent = tag;
+    tagsWrap.appendChild(sEl);
+  });
+  const note = t(`how.s${n}note`);
+  const noteEl = $('#howDetailNote');
+  noteEl.textContent = (note && note !== `how.s${n}note`) ? note : '';
+  noteEl.style.display = noteEl.textContent ? 'block' : 'none';
+  $$('.how-stage').forEach(g => g.classList.toggle('active', +g.dataset.stage === idx));
+  $$('.how-packets .pkt').forEach(p => p.style.opacity = '0.15');
+  $$('.how-packets .pkt' + n).forEach(p => p.style.opacity = '1');
+  const bar = $('#howProgressBar');
+  if (bar) bar.style.width = ((n / 5) * 100) + '%';
+  if (manual) resetHowAutoplay();
+}
+function resetHowAutoplay() {
+  clearInterval(howTimer);
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  howTimer = setInterval(() => { updateHowStep((howStep + 1) % 5); }, 4200);
+}
+function initHow() {
+  $$('.how-step').forEach(btn => {
+    btn.addEventListener('click', () => updateHowStep(+btn.dataset.step, true));
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); updateHowStep(+btn.dataset.step, true); }
+    });
+  });
+  const wrap = $('.how-layout');
+  if (wrap) {
+    wrap.addEventListener('mouseenter', () => clearInterval(howTimer));
+    wrap.addEventListener('mouseleave', resetHowAutoplay);
+    wrap.addEventListener('focusin', () => clearInterval(howTimer));
+    wrap.addEventListener('focusout', resetHowAutoplay);
+  }
+  updateHowStep(0, false);
+  // start autoplay when visible
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) resetHowAutoplay(); else clearInterval(howTimer); });
+    }, { threshold: 0.2 });
+    const sec = $('#how-it-works');
+    if (sec) io.observe(sec);
+  } else { resetHowAutoplay(); }
+}
+
 /* Init */
 document.addEventListener('DOMContentLoaded', () => {
   initHub();
+  initHow();
   applyLang();
   $('#langToggle').addEventListener('click', () => {
     lang = lang === 'en' ? 'ar' : 'en';
@@ -504,4 +613,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initForm();
   // sync counters when they become visible - already handled, but ensure hub initial meter
   updateHub('home', false);
+  updateHowStep(0, false);
 });

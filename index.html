@@ -30,6 +30,7 @@
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#home" data-nav="home" data-i18n="nav.home">Home</a>
         <a href="#about" data-nav="about" data-i18n="nav.about">About</a>
+        <a href="#how-it-works" data-nav="how-it-works" data-i18n="nav.how">How It Works</a>
         <a href="#solutions" data-nav="solutions" data-i18n="nav.solutions">Solutions</a>
         <a href="#technology" data-nav="technology" data-i18n="nav.technology">Technology</a>
         <a href="#sustainability" data-nav="sustainability" data-i18n="nav.sustainability">Sustainability</a>
@@ -275,6 +276,122 @@
                 <li><span class="ch-num">04</span><span class="ch-text" data-i18n="about.c4">Gaps in security and facility monitoring</span><span class="ch-line"></span></li>
                 <li><span class="ch-num">05</span><span class="ch-text" data-i18n="about.c5">Services that do not talk to each other</span><span class="ch-line"></span></li>
               </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HOW IT WORKS ===================== -->
+    <section class="section section-how" id="how-it-works" data-section="how-it-works">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker" data-i18n="how.kicker">How OASIS Works</p>
+          <h2 data-i18n="how.title">From sensors to <span class="text-accent">smart decisions.</span></h2>
+          <p class="section-lede" data-i18n="how.lede">One connected flow turns real-world signals into insights, actions, and better community management.</p>
+        </div>
+
+        <div class="how-layout reveal">
+          <div class="how-steps" role="tablist" aria-label="How OASIS works steps">
+            <button class="how-step active" role="tab" aria-selected="true" aria-controls="howPanel" data-step="0" id="howTab0">
+              <span class="how-step-num">01</span>
+              <span class="how-step-body"><strong data-i18n="how.s1t">Data Collection</strong><span data-i18n="how.s1s">Sensors capture real-time signals</span></span>
+            </button>
+            <button class="how-step" role="tab" aria-selected="false" aria-controls="howPanel" data-step="1" id="howTab1">
+              <span class="how-step-num">02</span>
+              <span class="how-step-body"><strong data-i18n="how.s2t">Processing</strong><span data-i18n="how.s2s">ESP32-S3 handles and routes data</span></span>
+            </button>
+            <button class="how-step" role="tab" aria-selected="false" aria-controls="howPanel" data-step="2" id="howTab2">
+              <span class="how-step-num">03</span>
+              <span class="how-step-body"><strong data-i18n="how.s3t">Connectivity</strong><span data-i18n="how.s3s">IoT platform unifies every system</span></span>
+            </button>
+            <button class="how-step" role="tab" aria-selected="false" aria-controls="howPanel" data-step="3" id="howTab3">
+              <span class="how-step-num">04</span>
+              <span class="how-step-body"><strong data-i18n="how.s4t">AI Integration</strong><span data-i18n="how.s4s">Analysis supports smarter decisions</span></span>
+            </button>
+            <button class="how-step" role="tab" aria-selected="false" aria-controls="howPanel" data-step="4" id="howTab4">
+              <span class="how-step-num">05</span>
+              <span class="how-step-body"><strong data-i18n="how.s5t">Monitoring &amp; Control</strong><span data-i18n="how.s5s">The Flutter app puts you in control</span></span>
+            </button>
+            <div class="how-progress" aria-hidden="true"><span id="howProgressBar"></span></div>
+          </div>
+
+          <div class="how-visual" role="tabpanel" id="howPanel" aria-labelledby="howTab0">
+            <div class="how-diagram">
+              <svg class="how-svg" viewBox="0 0 520 360" aria-hidden="true">
+                <defs>
+                  <linearGradient id="howFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#5eead4" stop-opacity="0"/><stop offset="50%" stop-color="#5eead4" stop-opacity=".9"/><stop offset="100%" stop-color="#5eead4" stop-opacity="0"/>
+                  </linearGradient>
+                  <filter id="howGlow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                </defs>
+                <!-- connection lines -->
+                <g class="how-lines" stroke="rgba(94,234,212,.22)" stroke-width="1.5" fill="none">
+                  <path id="hp1" d="M95 180 C140 180, 140 120, 185 120"/><path id="hp2" d="M95 180 C140 180, 140 180, 185 180"/><path id="hp3" d="M95 180 C140 180, 140 240, 185 240"/>
+                  <path id="hp4" d="M225 120 C255 120, 255 180, 285 180"/><path id="hp5" d="M225 180 L285 180"/><path id="hp6" d="M225 240 C255 240, 255 180, 285 180"/>
+                  <path id="hp7" d="M335 180 L385 180"/><path id="hp8" d="M435 180 L465 145"/><path id="hp9" d="M435 180 L465 215"/>
+                </g>
+                <g class="how-packets" fill="#5eead4" filter="url(#howGlow)">
+                  <circle r="3" class="pkt pkt1"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#hp2"/></animateMotion></circle>
+                  <circle r="2.5" class="pkt pkt1"><animateMotion dur="3.2s" repeatCount="indefinite" begin=".6s"><mpath href="#hp1"/></animateMotion></circle>
+                  <circle r="2.5" class="pkt pkt1"><animateMotion dur="3.4s" repeatCount="indefinite" begin="1.2s"><mpath href="#hp3"/></animateMotion></circle>
+                  <circle r="3" class="pkt pkt2"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#hp5"/></animateMotion></circle>
+                  <circle r="3" class="pkt pkt3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#hp7"/></animateMotion></circle>
+                  <circle r="2.8" class="pkt pkt4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#hp8"/></animateMotion></circle>
+                  <circle r="2.8" class="pkt pkt4"><animateMotion dur="2.6s" repeatCount="indefinite" begin=".5s"><mpath href="#hp9"/></animateMotion></circle>
+                </g>
+
+                <!-- Stage 1 sensors -->
+                <g class="how-stage" data-stage="0">
+                  <rect x="30" y="125" width="70" height="110" rx="18" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <text x="65" y="153" text-anchor="middle" fill="#5eead4" font-size="9" font-family="Manrope,sans-serif" font-weight="700">SENSORS</text>
+                  <circle cx="52" cy="174" r="8" fill="rgba(94,234,212,.1)" stroke="rgba(94,234,212,.4)"/><path d="M52 170v8M48 174h8" stroke="#86efac" stroke-width="1.4"/>
+                  <circle cx="78" cy="174" r="8" fill="rgba(94,234,212,.1)" stroke="rgba(94,234,212,.4)"/><path d="M78 170a4 4 0 0 1 0 8" fill="none" stroke="#7dd3fc" stroke-width="1.4"/>
+                  <circle cx="52" cy="200" r="8" fill="rgba(94,234,212,.1)" stroke="rgba(94,234,212,.4)"/><path d="M49 203h6M52 197v4" stroke="#fde68a" stroke-width="1.4"/>
+                  <circle cx="78" cy="200" r="8" fill="rgba(94,234,212,.1)" stroke="rgba(94,234,212,.4)"/><path d="M75 200h6M78 197v6" stroke="#86efac" stroke-width="1.4"/>
+                </g>
+                <!-- Stage 2 ESP32 -->
+                <g class="how-stage" data-stage="1">
+                  <rect x="175" y="95" width="60" height="50" rx="12" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <text x="205" y="118" text-anchor="middle" fill="#eafff7" font-size="8.5" font-family="JetBrains Mono,monospace" font-weight="600">ESP32</text>
+                  <text x="205" y="130" text-anchor="middle" fill="#5eead4" font-size="7" font-family="Manrope,sans-serif">S3</text>
+                  <rect x="175" y="155" width="60" height="50" rx="12" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <text x="205" y="178" text-anchor="middle" fill="#eafff7" font-size="8.5" font-family="JetBrains Mono,monospace" font-weight="600">ESP32</text>
+                  <text x="205" y="190" text-anchor="middle" fill="#5eead4" font-size="7" font-family="Manrope,sans-serif">S3</text>
+                  <rect x="175" y="215" width="60" height="50" rx="12" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <text x="205" y="238" text-anchor="middle" fill="#eafff7" font-size="8.5" font-family="JetBrains Mono,monospace" font-weight="600">ESP32</text>
+                  <text x="205" y="250" text-anchor="middle" fill="#5eead4" font-size="7" font-family="Manrope,sans-serif">S3</text>
+                </g>
+                <!-- Stage 3 platform -->
+                <g class="how-stage" data-stage="2">
+                  <rect x="275" y="145" width="70" height="70" rx="20" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <path d="M298 175h24M298 185h24M306 167v26M318 167v26" stroke="#5eead4" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+                  <circle cx="310" cy="180" r="16" fill="none" stroke="rgba(94,234,212,.35)" stroke-dasharray="4 4"><animateTransform attributeName="transform" type="rotate" from="0 310 180" to="360 310 180" dur="12s" repeatCount="indefinite"/></circle>
+                  <text x="310" y="230" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="Manrope,sans-serif">IoT PLATFORM</text>
+                </g>
+                <!-- Stage 4 AI -->
+                <g class="how-stage" data-stage="3">
+                  <rect x="375" y="150" width="70" height="60" rx="18" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <path d="M410 168l8 5-8 5-8-5zM402 173v8l8 5 8-5v-8" fill="none" stroke="#86efac" stroke-width="1.5" stroke-linejoin="round"/>
+                  <text x="410" y="225" text-anchor="middle" fill="#94a3b8" font-size="8" font-family="Manrope,sans-serif">AI ENGINE</text>
+                </g>
+                <!-- Stage 5 app -->
+                <g class="how-stage" data-stage="4">
+                  <rect x="455" y="118" width="44" height="58" rx="10" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <rect x="461" y="126" width="32" height="38" rx="4" fill="rgba(94,234,212,.08)"/>
+                  <path d="M469 140h16M469 147h12M469 154h14" stroke="#5eead4" stroke-width="1.5" stroke-linecap="round"/>
+                  <text x="477" y="188" text-anchor="middle" fill="#94a3b8" font-size="7.5" font-family="Manrope,sans-serif">APP</text>
+                  <rect x="455" y="198" width="44" height="36" rx="10" fill="rgba(10,32,24,.85)" stroke="rgba(94,234,212,.25)"/>
+                  <path d="M470 216h14M477 209v14" stroke="#86efac" stroke-width="1.8" stroke-linecap="round"/>
+                  <text x="477" y="246" text-anchor="middle" fill="#94a3b8" font-size="7.5" font-family="Manrope,sans-serif">CONTROL</text>
+                </g>
+              </svg>
+            </div>
+            <div class="how-detail" id="howDetail">
+              <h3 id="howDetailTitle">Data Collection</h3>
+              <p id="howDetailDesc"></p>
+              <div class="how-tags" id="howDetailTags"></div>
+              <p class="how-note" id="howDetailNote"></p>
             </div>
           </div>
         </div>
@@ -545,6 +662,7 @@
       <div class="footer-col">
         <h4 data-i18n="footer.explore">Explore</h4>
         <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#how-it-works" data-i18n="nav.how">How It Works</a>
         <a href="#solutions" data-i18n="nav.solutions">Solutions</a>
         <a href="#technology" data-i18n="nav.technology">Technology</a>
         <a href="#sustainability" data-i18n="nav.sustainability">Sustainability</a>
